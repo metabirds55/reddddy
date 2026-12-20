@@ -43,33 +43,66 @@
         }
 
         .card {
-            background: rgba(18, 18, 18, 0.9);
-            border: 1px solid rgba(212, 175, 55, 0.35);
+            background: rgba(18, 18, 18, 0.95);
+            border: 1px solid rgba(212, 175, 55, 0.4);
             border-radius: 20px;
             padding: 40px 30px;
             max-width: 420px;
             width: 100%;
             text-align: center;
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.8), 0 0 25px rgba(212, 175, 55, 0.12);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.85), 0 0 25px rgba(212, 175, 55, 0.15);
         }
 
         .dp-container {
-            width: 130px;
-            height: 130px;
+            width: 140px;
+            height: 140px;
             margin: 0 auto 20px;
             border-radius: 50%;
             padding: 4px;
             background: linear-gradient(135deg, #f3e5ab, #d4af37, #aa7c11);
-            box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+            box-shadow: 0 0 22px rgba(212, 175, 55, 0.35);
+            display: flex;
+            justify-content: center;
+            align-items: center;
         }
 
-        .dp-container img {
+        .dp-inner {
             width: 100%;
             height: 100%;
             border-radius: 50%;
-            object-fit: cover;
-            background-color: #000;
-            display: block;
+            background-color: #000000;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+        }
+
+        .logo-main {
+            font-size: 24px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            background: linear-gradient(90deg, #f3e5ab, #d4af37, #f3e5ab);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1;
+        }
+
+        .logo-sub {
+            font-size: 10px;
+            font-weight: 600;
+            color: #d4af37;
+            letter-spacing: 2px;
+            margin-top: 4px;
+        }
+
+        .logo-since {
+            font-size: 8px;
+            color: #a3a3a3;
+            letter-spacing: 1.5px;
+            margin-top: 5px;
+            border-top: 1px solid rgba(212, 175, 55, 0.4);
+            padding-top: 3px;
         }
 
         h1 {
@@ -112,12 +145,13 @@
             letter-spacing: 1px;
             border-radius: 50px;
             transition: transform 0.25s ease, box-shadow 0.25s ease;
-            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.35);
+            cursor: pointer;
         }
 
         .telegram-btn:hover {
             transform: translateY(-3px);
-            box-shadow: 0 12px 25px rgba(212, 175, 55, 0.5);
+            box-shadow: 0 12px 25px rgba(212, 175, 55, 0.55);
         }
 
         .telegram-btn svg {
@@ -136,9 +170,13 @@
 <body>
 
     <div class="card">
+        <!-- Inbuilt Gold DP Logo -->
         <div class="dp-container">
-            <!-- Apni photo ka naam logo.jpg rakhein ya yahan filename change karein -->
-            <img src="logo.jpg" alt="REDDY Logo">
+            <div class="dp-inner">
+                <div class="logo-main">REDDY</div>
+                <div class="logo-sub">ANNA</div>
+                <div class="logo-since">SINCE 2010</div>
+            </div>
         </div>
 
         <h1>REDDY</h1>
@@ -148,5 +186,18 @@
             Official Telegram channel se judne ke liye neeche diye gaye button par click karein. Latest updates aur direct support ke liye join karein.
         </p>
 
+        <!-- Telegram Button -->
         <a href="https://t.me/+KIlRYcl6pZkxODY1" target="_blank" rel="noopener noreferrer" class="telegram-btn">
-            <svg viewBox="0 0 2
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18 1.897-.962 6.502-1.359 8.627-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.461-1.901-.903-1.056-.692-1.653-1.123-2.678-1.799-1.185-.781-.417-1.21.258-1.911.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.139-5.062 3.345-.479.329-.913.489-1.302.481-.428-.009-1.252-.242-1.865-.442-.751-.244-1.349-.374-1.297-.789.027-.216.324-.437.893-.663 3.498-1.524 5.831-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635.099-.002.321.023.465.141.121.099.155.232.171.326.016.093.036.306.02.472z"/>
+            </svg>
+            JOIN TELEGRAM
+        </a>
+
+        <div class="footer-note">
+            &copy; 2026 REDDY. All Rights Reserved.
+        </div>
+    </div>
+
+</body>
+</html>
